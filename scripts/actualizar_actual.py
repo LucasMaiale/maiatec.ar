@@ -2,6 +2,69 @@ import json
 import os
 import urllib.parse
 import urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+
+def _get_outdoor_temp_and_time(data, tz):
+    now = datetime.now(tz)
+    outdoor = data.get("outdoor") if isinstance(data, dict) else None
+    temp_obj = outdoor.get("temperature") if isinstance(outdoor, dict) else None
+
+    if isinstance(temp_obj, dict):
+        temp = float(temp_obj["value"])
+        raw_time = temp_obj.get("time")
+    else:
+        temp = float(temp_obj)
+        raw_time = None
+
+    peak_dt = now
+    if raw_time is not None:
+        try:
+            ts = int(float(raw_time))
+            if ts > 10**11:
+                ts = ts // 1000
+            peak_dt = datetime.fromtimestamp(ts, tz=tz)
+        except (ValueError, TypeError):
+            pass
+
+    return temp, peak_dt.strftime("%H:%M")
+
+
+def _update_maxmin_json(data):
+    tz = ZoneInfo("America/Argentina/Buenos_Aires")
+    now = datetime.now(tz)
+    today = now.strftime("%Y-%m-%d")
+    temp, peak_time = _get_outdoor_temp_and_time(data, tz)
+
+    maxmin_path = "data/maxmin.json"
+    current = None
+
+    if os.path.exists(maxmin_path):
+        try:
+            with open(maxmin_path, "r", encoding="utf-8") as f:
+                loaded = json.load(f)
+            if isinstance(loaded, dict) and loaded.get("date") == today:
+                current = loaded
+        except (OSError, json.JSONDecodeError, KeyError, TypeError):
+            current = None
+
+    if current is None:
+        current = {
+            "date": today,
+            "max": {"value": temp, "time": peak_time},
+            "min": {"value": temp, "time": peak_time},
+        }
+    else:
+        if temp >= float(current["max"]["value"]):
+            current["max"] = {"value": temp, "time": peak_time}
+        if temp <= float(current["min"]["value"]):
+            current["min"] = {"value": temp, "time": peak_time}
+
+    with open(maxmin_path, "w", encoding="utf-8") as f:
+        json.dump(current, f, indent=2, ensure_ascii=False)
+
+    print("Archivo data/maxmin.json generado/actualizado con éxito.")
 
 
 def fetch_and_clean_weather():
@@ -56,6 +119,8 @@ def fetch_and_clean_weather():
         json.dump(raw_data, f, indent=2, ensure_ascii=False)
 
     print("Archivo data/latest.json generado con éxito.")
+
+    _update_maxmin_json(data)
 
 
 if __name__ == "__main__":
