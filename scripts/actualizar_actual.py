@@ -32,10 +32,10 @@ def update_maxmin_weather(data):
             pass
 
     peak_time = peak_dt.strftime("%H:%M")
-    maxmin_path = "data/maxmin.json"
+    maxmin_path = os.path.join("data", "maxmin.json")
 
     existing = None
-    if os.path.exists(maxmin_path):
+    if os.path.exists(maxmin_path) and os.path.getsize(maxmin_path) > 0:
         try:
             with open(maxmin_path, "r", encoding="utf-8") as f:
                 loaded = json.load(f)
@@ -53,7 +53,6 @@ def update_maxmin_weather(data):
         except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError):
             existing = None
 
-    # Resetear en la primera ejecución del día a partir de las 00:01
     if existing is None:
         if now.time() < time(0, 1):
             return
@@ -79,6 +78,7 @@ def update_maxmin_weather(data):
             "min": {"value": cur_min, "time": cur_min_time},
         }
 
+    os.makedirs("data", exist_ok=True)
     with open(maxmin_path, "w", encoding="utf-8") as f:
         json.dump(maxmin_data, f, indent=2, ensure_ascii=False)
 
