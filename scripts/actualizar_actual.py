@@ -32,7 +32,7 @@ def update_maxmin_weather(data):
             pass
 
     peak_time = peak_dt.strftime("%H:%M")
-    maxmin_path = os.path.join("data", "maxmin.json")
+    maxmin_path = os.path.join("data", "maxmindia.json")
 
     existing = None
     if os.path.exists(maxmin_path) and os.path.getsize(maxmin_path) > 0:
@@ -82,7 +82,7 @@ def update_maxmin_weather(data):
     with open(maxmin_path, "w", encoding="utf-8") as f:
         json.dump(maxmin_data, f, indent=2, ensure_ascii=False)
 
-    print("Archivo data/maxmin.json actualizado con éxito.")
+    print("Archivo data/maxmindia.json actualizado con éxito.")
 
 
 def fetch_and_clean_weather():

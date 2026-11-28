@@ -30,6 +30,6 @@ jobs:
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
-          git add data/latest.json data/maxmin.json
+          git add data/latest.json data/maxmindia.json
           git commit -m "Clima Chacabuco: Actualización de latest.json" || echo "Sin cambios"
           git push
