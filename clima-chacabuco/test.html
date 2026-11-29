@@ -118,7 +118,7 @@
             --border: #f0f0f0;
         }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+- { box-sizing: border-box; margin: 0; padding: 0; }
         
         body { 
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
@@ -354,7 +354,7 @@
             <span class="label">Temperatura</span>
             <div class="value-box">
                 <div><span class="value" id="temp">&nbsp;</span><span class="unit">°C</span></div>
-                <span class="gust-sub">(Mín: <span id="temp-min">--.-</span>°C <span id="temp-min-time">--:--</span> · Máx: <span id="temp-max">--.-</span>°C <span id="temp-max-time">--:--</span>)</span>
+                <span class="gust-sub">(Mín: <span id="temp-min">&nbsp;</span>°C/<span id="temp-min-time"></span>h. - Máx: <span id="temp-max">&nbsp;</span>°C/<span id="temp-max-time"></span>h.)</span>
             </div>
         </article>
 
@@ -472,7 +472,7 @@
             const [resLatest, resHistory, resMinMax] = await Promise.all([
                 fetch('/data/latest.json?t=' + Date.now()),
                 fetch('/data/lluvias_acumuladas.json?t=' + Date.now()),
-                fetch('/data/minmaxdia.json?t=' + Date.now())
+                fetch('/data/maxmindia.json?t=' + Date.now())
             ]);
 
             if (!resLatest.ok) throw new Error();
@@ -495,11 +495,11 @@
                 const minMaxData = await resMinMax.json();
                 if (minMaxData.min) {
                     document.getElementById('temp-min').innerText = parseFloat(minMaxData.min.value).toFixed(1);
-                    document.getElementById('temp-min-time').innerText = minMaxData.min.time || '--:--';
+                    document.getElementById('temp-min-time').innerText = minMaxData.min.time ? `${minMaxData.min.time}` : '';
                 }
                 if (minMaxData.max) {
                     document.getElementById('temp-max').innerText = parseFloat(minMaxData.max.value).toFixed(1);
-                    document.getElementById('temp-max-time').innerText = minMaxData.max.time || '--:--';
+                    document.getElementById('temp-max-time').innerText = minMaxData.max.time ? `${minMaxData.max.time}` : '';
                 }
             }
             
