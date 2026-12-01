@@ -1,111 +1,111 @@
 {
   "code": 0,
   "msg": "success",
-  "time": "1796160044",
+  "time": "1796160662",
   "data": {
     "outdoor": {
       "temperature": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "℃",
-        "value": "26.3"
+        "value": "25.6"
       },
       "feels_like": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "℃",
-        "value": "26.3"
+        "value": "25.6"
       },
       "app_temp": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "℃",
-        "value": "27.9"
+        "value": "27.6"
       },
       "dew_point": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "℃",
-        "value": "19.4"
+        "value": "19.3"
       },
       "humidity": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "%",
-        "value": "66"
+        "value": "68"
       }
     },
     "solar_and_uvi": {
       "solar": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "W/m²",
-        "value": "60.1"
+        "value": "83.1"
       },
       "uvi": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "",
         "value": "0"
       }
     },
     "rainfall": {
       "rain_rate": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm/hr",
         "value": "0.0"
       },
       "daily": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "5.9"
       },
       "event": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "5.9"
       },
       "1_hour": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "0.0"
       },
       "weekly": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "5.9"
       },
       "monthly": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "5.9"
       },
       "yearly": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "mm",
         "value": "477.8"
       }
     },
     "wind": {
       "wind_speed": {
-        "time": "1796160039",
+        "time": "1796160629",
+        "unit": "km/h",
+        "value": "6.8"
+      },
+      "wind_gust": {
+        "time": "1796160629",
         "unit": "km/h",
         "value": "9.4"
       },
-      "wind_gust": {
-        "time": "1796160039",
-        "unit": "km/h",
-        "value": "11.2"
-      },
       "wind_direction": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "º",
-        "value": "185"
+        "value": "184"
       }
     },
     "pressure": {
       "relative": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "hPa",
-        "value": "1002.2"
+        "value": "1002.5"
       },
       "absolute": {
-        "time": "1796160039",
+        "time": "1796160629",
         "unit": "hPa",
-        "value": "997.1"
+        "value": "997.4"
       }
     }
   }
