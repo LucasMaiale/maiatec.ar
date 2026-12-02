@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.06985664367675781,
+  "generationtime_ms": 0.061631202697753906,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -111,9 +111,12 @@
       "2026-12-05T23:00"
     ],
     "precipitation_probability": [
-      24,
-      16,
-      7,
+      75,
+      68,
+      51,
+      35,
+      22,
+      9,
       0,
       0,
       0,
@@ -190,23 +193,20 @@
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      5,
-      12,
-      18,
-      24,
-      30,
-      31,
-      25,
-      14,
+      2,
       6,
-      3,
-      3
+      10,
+      14,
+      19,
+      24,
+      31,
+      37,
+      39,
+      32,
+      20,
+      10,
+      5,
+      2
     ],
     "precipitation": [
       0.4,
@@ -422,7 +422,7 @@
       "horario": "06:00 a 12:00",
       "inicio_iso": "2026-12-05T06:00",
       "fin_iso": "2026-12-05T11:00",
-      "probabilidad_max_pct": 0,
+      "probabilidad_max_pct": 6,
       "precipitacion_total_mm": 0.0
     },
     {
@@ -431,7 +431,7 @@
       "horario": "12:00 a 18:00",
       "inicio_iso": "2026-12-05T12:00",
       "fin_iso": "2026-12-05T17:00",
-      "probabilidad_max_pct": 30,
+      "probabilidad_max_pct": 37,
       "precipitacion_total_mm": 1.2
     },
     {
@@ -440,7 +440,7 @@
       "horario": "18:00 a 24:00",
       "inicio_iso": "2026-12-05T18:00",
       "fin_iso": "2026-12-05T23:00",
-      "probabilidad_max_pct": 31,
+      "probabilidad_max_pct": 39,
       "precipitacion_total_mm": 0.3
     }
   ]
