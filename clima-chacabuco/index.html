@@ -365,6 +365,52 @@
             border-radius: 10px; 
             border-bottom: none !important; 
         }
+
+        /* Estilo para el modal de confirmación */
+        dialog::backdrop {
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .modal-wa {
+            border: 1.5px solid var(--text);
+            border-radius: 8px;
+            padding: 20px;
+            max-width: 90%;
+            width: 340px;
+            margin: auto;
+            background-color: var(--bg);
+            color: var(--text);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .modal-wa p {
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+        }
+
+        .modal-wa-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            margin-top: 18px;
+        }
+
+        .modal-btn {
+            padding: 8px 12px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 1.5px solid var(--text);
+            background: transparent;
+            color: var(--text);
+        }
+
+        .modal-btn-primary {
+            background-color: var(--text);
+            color: var(--bg);
+        }
     </style>
     
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-8BPCML95R3"></script>
@@ -480,6 +526,7 @@
         </div>
         
         <a href="https://wa.me/5492352502050?text=QUIERO%20TENER%20MI%20PROPIA%20ESTACI%C3%93N"  
+           id="btn-pedir-estacion"
            class="bookmark-btn"
            target="_blank"
            rel="noopener"
@@ -492,6 +539,16 @@
         </button>
     </footer>
 </div>
+
+<!-- Modal nativo de confirmación -->
+<dialog id="modal-confirmar-wa" class="modal-wa">
+    <p style="font-weight: 800; text-transform: uppercase; margin-bottom: 6px;">¿Abrir WhatsApp?</p>
+    <p style="color: var(--sub);">Se va a iniciar un chat para consultar por tu propia estación meteorológica.</p>
+    <div class="modal-wa-actions">
+        <button type="button" id="btn-cancelar-wa" class="modal-btn">Cancelar</button>
+        <button type="button" id="btn-confirmar-wa" class="modal-btn modal-btn-primary">Continuar</button>
+    </div>
+</dialog>
 
 <script>
     function getMonday(date) {
@@ -528,7 +585,7 @@
             document.getElementById('rain-24').innerText = rainToday.toFixed(1);
             document.getElementById('rain-month').innerText = parseFloat(d.rainfall.monthly.value).toFixed(1);
             document.getElementById('wind').innerText = parseFloat(d.wind.wind_speed.value).toFixed(1);
-            document.getElementById('gust').innerText = parseFloat(d.wind.wind_gust.value).toFixed(1);
+            document.getElementById('gust').innerText = parseFloat(d.gust ? d.gust.value : d.wind.wind_gust.value).toFixed(1);
 
             if (resMinMax.ok) {
                 const minMaxData = await resMinMax.json();
@@ -581,6 +638,42 @@
         const shortcut = isMac ? 'Cmd + D' : 'Ctrl + D';
         alert('Para guardar el acceso a esta página, agregala a los Marcadores de tu celular o presioná ' + shortcut + ' si estás en una PC');
     }
+
+    // Lógica para interceptar el clic y mostrar el modal nativo
+    (function () {
+        const btnAbrir = document.getElementById("btn-pedir-estacion");
+        const modal = document.getElementById("modal-confirmar-wa");
+        const btnCancelar = document.getElementById("btn-cancelar-wa");
+        const btnConfirmar = document.getElementById("btn-confirmar-wa");
+
+        if (!btnAbrir || !modal) return;
+
+        btnAbrir.addEventListener("click", function (e) {
+            e.preventDefault();
+            if (typeof modal.showModal === "function") {
+                modal.showModal();
+            } else {
+                if (window.confirm("¿Querés abrir WhatsApp para consultar por tu propia estación?")) {
+                    window.open(btnAbrir.href, "_blank", "noopener,noreferrer");
+                }
+            }
+        });
+
+        btnCancelar.addEventListener("click", function () {
+            modal.close();
+        });
+
+        modal.addEventListener("click", function (e) {
+            if (e.target === modal) {
+                modal.close();
+            }
+        });
+
+        btnConfirmar.addEventListener("click", function () {
+            modal.close();
+            window.open(btnAbrir.href, "_blank", "noopener,noreferrer");
+        });
+    })();
 </script>
 
 </body>
