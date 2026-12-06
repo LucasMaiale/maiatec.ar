@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.058650970458984375,
+  "generationtime_ms": 0.141143798828125,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -211,6 +211,23 @@
     "precipitation": [
       0.0,
       0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
       0.1,
       0.0,
       0.0,
@@ -225,11 +242,6 @@
       0.0,
       0.0,
       0.0,
-      0.1,
-      0.0,
-      0.0,
-      0.0,
-      0.1,
       0.0,
       0.0,
       0.0,
@@ -248,31 +260,11 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
+      0.2,
       0.0,
       0.0,
       0.0,
       0.3,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
       0.1,
       0.0,
       0.0,
@@ -281,25 +273,33 @@
       0.0,
       0.0,
       0.0,
-      0.5,
-      0.5,
-      0.4,
+      0.0,
+      0.8,
+      0.9,
       0.0,
       0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      4.2,
+      1.6,
+      0.2,
+      0.7,
+      1.2,
+      1.6,
+      1.1,
+      0.9,
+      1.2,
       0.3,
-      4.5,
-      5.6,
-      4.1,
-      3.2,
-      1.4,
-      1.4,
-      1.4,
-      3.0,
-      3.0,
-      3.0,
-      0.1,
-      0.1,
-      0.1,
+      0.5,
+      2.0,
+      0.5,
+      0.5,
+      0.5,
       0.0,
       0.0,
       0.0,
@@ -308,15 +308,6 @@
     ]
   },
   "franjas_procesadas": [
-    {
-      "fecha": "2026-12-06",
-      "franja": "Madrugada",
-      "horario": "00:00 a 06:00",
-      "inicio_iso": "2026-12-06T00:00",
-      "fin_iso": "2026-12-06T05:00",
-      "probabilidad_max_pct": 22,
-      "precipitacion_total_mm": 0.1
-    },
     {
       "fecha": "2026-12-06",
       "franja": "Mañana",
@@ -333,7 +324,7 @@
       "inicio_iso": "2026-12-06T12:00",
       "fin_iso": "2026-12-06T17:00",
       "probabilidad_max_pct": 9,
-      "precipitacion_total_mm": 0.1
+      "precipitacion_total_mm": 0.0
     },
     {
       "fecha": "2026-12-06",
@@ -342,7 +333,7 @@
       "inicio_iso": "2026-12-06T18:00",
       "fin_iso": "2026-12-06T23:00",
       "probabilidad_max_pct": 20,
-      "precipitacion_total_mm": 0.1
+      "precipitacion_total_mm": 0.2
     },
     {
       "fecha": "2026-12-07",
@@ -387,7 +378,7 @@
       "inicio_iso": "2026-12-08T00:00",
       "fin_iso": "2026-12-08T05:00",
       "probabilidad_max_pct": 25,
-      "precipitacion_total_mm": 0.0
+      "precipitacion_total_mm": 0.2
     },
     {
       "fecha": "2026-12-08",
@@ -396,7 +387,7 @@
       "inicio_iso": "2026-12-08T06:00",
       "fin_iso": "2026-12-08T11:00",
       "probabilidad_max_pct": 42,
-      "precipitacion_total_mm": 0.3
+      "precipitacion_total_mm": 0.4
     },
     {
       "fecha": "2026-12-08",
@@ -405,7 +396,7 @@
       "inicio_iso": "2026-12-08T12:00",
       "fin_iso": "2026-12-08T17:00",
       "probabilidad_max_pct": 41,
-      "precipitacion_total_mm": 0.1
+      "precipitacion_total_mm": 0.8
     },
     {
       "fecha": "2026-12-08",
@@ -414,7 +405,7 @@
       "inicio_iso": "2026-12-08T18:00",
       "fin_iso": "2026-12-08T23:00",
       "probabilidad_max_pct": 37,
-      "precipitacion_total_mm": 0.0
+      "precipitacion_total_mm": 0.9
     },
     {
       "fecha": "2026-12-09",
@@ -423,7 +414,7 @@
       "inicio_iso": "2026-12-09T00:00",
       "fin_iso": "2026-12-09T05:00",
       "probabilidad_max_pct": 65,
-      "precipitacion_total_mm": 1.7
+      "precipitacion_total_mm": 6.4
     },
     {
       "fecha": "2026-12-09",
@@ -432,7 +423,7 @@
       "inicio_iso": "2026-12-09T06:00",
       "fin_iso": "2026-12-09T11:00",
       "probabilidad_max_pct": 89,
-      "precipitacion_total_mm": 20.2
+      "precipitacion_total_mm": 5.7
     },
     {
       "fecha": "2026-12-09",
@@ -441,7 +432,7 @@
       "inicio_iso": "2026-12-09T12:00",
       "fin_iso": "2026-12-09T17:00",
       "probabilidad_max_pct": 86,
-      "precipitacion_total_mm": 10.6
+      "precipitacion_total_mm": 5.0
     },
     {
       "fecha": "2026-12-09",
@@ -450,7 +441,7 @@
       "inicio_iso": "2026-12-09T18:00",
       "fin_iso": "2026-12-09T23:00",
       "probabilidad_max_pct": 63,
-      "precipitacion_total_mm": 0.1
+      "precipitacion_total_mm": 0.5
     }
   ]
 }
