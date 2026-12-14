@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.037789344787597656,
+  "generationtime_ms": 0.058770179748535156,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -211,19 +211,9 @@
     "precipitation": [
       0.0,
       0.0,
-      1.6,
-      4.1,
-      1.8,
-      0.7,
-      0.2,
-      0.1,
-      0.1,
-      0.1,
-      0.3,
-      0.2,
-      0.2,
       0.0,
-      0.2,
+      4.2,
+      1.2,
       0.1,
       0.0,
       0.0,
@@ -303,20 +293,21 @@
       0.0,
       0.0,
       0.0,
-      0.5,
-      0.5
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
     ]
   },
   "franjas_procesadas": [
-    {
-      "fecha": "2026-12-14",
-      "franja": "Madrugada",
-      "horario": "00:00 a 06:00",
-      "inicio_iso": "2026-12-14T00:00",
-      "fin_iso": "2026-12-14T05:00",
-      "probabilidad_max_pct": 84,
-      "precipitacion_total_mm": 8.2
-    },
     {
       "fecha": "2026-12-14",
       "franja": "Mañana",
@@ -324,7 +315,7 @@
       "inicio_iso": "2026-12-14T06:00",
       "fin_iso": "2026-12-14T11:00",
       "probabilidad_max_pct": 82,
-      "precipitacion_total_mm": 1.0
+      "precipitacion_total_mm": 0.0
     },
     {
       "fecha": "2026-12-14",
@@ -333,7 +324,7 @@
       "inicio_iso": "2026-12-14T12:00",
       "fin_iso": "2026-12-14T17:00",
       "probabilidad_max_pct": 49,
-      "precipitacion_total_mm": 0.5
+      "precipitacion_total_mm": 0.0
     },
     {
       "fecha": "2026-12-14",
@@ -450,7 +441,7 @@
       "inicio_iso": "2026-12-17T18:00",
       "fin_iso": "2026-12-17T23:00",
       "probabilidad_max_pct": 30,
-      "precipitacion_total_mm": 1.0
+      "precipitacion_total_mm": 0.0
     }
   ]
 }
