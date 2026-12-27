@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.0457763671875,
+  "generationtime_ms": 0.048160552978515625,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -289,10 +289,10 @@
       0.0,
       0.0,
       0.0,
+      0.0,
       3.1,
-      0.5,
-      0.1,
-      0.1,
+      0.6,
+      0.2,
       0.0,
       0.0,
       0.0,
@@ -308,15 +308,6 @@
     ]
   },
   "franjas_procesadas": [
-    {
-      "fecha": "2026-12-27",
-      "franja": "Mañana",
-      "horario": "06:00 a 12:00",
-      "inicio_iso": "2026-12-27T06:00",
-      "fin_iso": "2026-12-27T11:00",
-      "probabilidad_max_pct": 0,
-      "precipitacion_total_mm": 0.0
-    },
     {
       "fecha": "2026-12-27",
       "franja": "Tarde",
@@ -423,7 +414,7 @@
       "inicio_iso": "2026-12-30T06:00",
       "fin_iso": "2026-12-30T11:00",
       "probabilidad_max_pct": 51,
-      "precipitacion_total_mm": 3.8
+      "precipitacion_total_mm": 3.9
     },
     {
       "fecha": "2026-12-30",
