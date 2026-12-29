@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.06556510925292969,
+  "generationtime_ms": 0.07748603820800781,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -224,30 +224,30 @@
       0.0,
       0.0,
       0.0,
+      0.0,
+      0.0,
       0.1,
-      0.1,
-      0.1,
-      0.1,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
       0.1,
-      0.1,
-      0.4,
-      1.8,
-      9.5,
-      0.6,
-      0.6,
-      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      3.3,
       0.2,
-      0.0,
+      0.7,
+      0.2,
+      0.1,
+      0.2,
       0.0,
       0.0,
       0.0,
@@ -310,15 +310,6 @@
   "franjas_procesadas": [
     {
       "fecha": "2026-12-29",
-      "franja": "Madrugada",
-      "horario": "00:00 a 06:00",
-      "inicio_iso": "2026-12-29T00:00",
-      "fin_iso": "2026-12-29T05:00",
-      "probabilidad_max_pct": 0,
-      "precipitacion_total_mm": 0.0
-    },
-    {
-      "fecha": "2026-12-29",
       "franja": "Mañana",
       "horario": "06:00 a 12:00",
       "inicio_iso": "2026-12-29T06:00",
@@ -333,7 +324,7 @@
       "inicio_iso": "2026-12-29T12:00",
       "fin_iso": "2026-12-29T17:00",
       "probabilidad_max_pct": 30,
-      "precipitacion_total_mm": 0.3
+      "precipitacion_total_mm": 0.1
     },
     {
       "fecha": "2026-12-29",
@@ -351,7 +342,7 @@
       "inicio_iso": "2026-12-30T00:00",
       "fin_iso": "2026-12-30T05:00",
       "probabilidad_max_pct": 24,
-      "precipitacion_total_mm": 0.1
+      "precipitacion_total_mm": 0.0
     },
     {
       "fecha": "2026-12-30",
@@ -360,7 +351,7 @@
       "inicio_iso": "2026-12-30T06:00",
       "fin_iso": "2026-12-30T11:00",
       "probabilidad_max_pct": 56,
-      "precipitacion_total_mm": 13.0
+      "precipitacion_total_mm": 4.5
     },
     {
       "fecha": "2026-12-30",
@@ -369,7 +360,7 @@
       "inicio_iso": "2026-12-30T12:00",
       "fin_iso": "2026-12-30T17:00",
       "probabilidad_max_pct": 53,
-      "precipitacion_total_mm": 0.7
+      "precipitacion_total_mm": 0.5
     },
     {
       "fecha": "2026-12-30",
