@@ -1,7 +1,7 @@
 {
   "latitude": -34.622143,
   "longitude": -60.45453,
-  "generationtime_ms": 0.07474422454833984,
+  "generationtime_ms": 0.048041343688964844,
   "utc_offset_seconds": -10800,
   "timezone": "America/Buenos_Aires",
   "timezone_abbreviation": "GMT-3",
@@ -193,20 +193,20 @@
       0,
       1,
       2,
-      5,
+      4,
+      6,
       8,
       12,
-      17,
-      22,
-      25,
-      24,
-      20,
+      16,
+      18,
       16,
       12,
-      7,
-      4,
-      3,
-      4
+      8,
+      5,
+      2,
+      0,
+      1,
+      3
     ],
     "precipitation": [
       0.0,
@@ -292,12 +292,12 @@
       0.0,
       0.0,
       0.0,
-      1.5,
-      0.3,
+      0.0,
+      0.6,
+      0.0,
+      0.4,
       0.1,
-      0.0,
-      0.0,
-      0.0,
+      0.3,
       0.0,
       0.0,
       0.0,
@@ -308,15 +308,6 @@
     ]
   },
   "franjas_procesadas": [
-    {
-      "fecha": "2026-12-31",
-      "franja": "Mañana",
-      "horario": "06:00 a 12:00",
-      "inicio_iso": "2026-12-31T06:00",
-      "fin_iso": "2026-12-31T11:00",
-      "probabilidad_max_pct": 0,
-      "precipitacion_total_mm": 0.0
-    },
     {
       "fecha": "2026-12-31",
       "franja": "Tarde",
@@ -422,8 +413,8 @@
       "horario": "06:00 a 12:00",
       "inicio_iso": "2027-01-03T06:00",
       "fin_iso": "2027-01-03T11:00",
-      "probabilidad_max_pct": 8,
-      "precipitacion_total_mm": 1.5
+      "probabilidad_max_pct": 6,
+      "precipitacion_total_mm": 0.0
     },
     {
       "fecha": "2027-01-03",
@@ -431,8 +422,8 @@
       "horario": "12:00 a 18:00",
       "inicio_iso": "2027-01-03T12:00",
       "fin_iso": "2027-01-03T17:00",
-      "probabilidad_max_pct": 25,
-      "precipitacion_total_mm": 0.4
+      "probabilidad_max_pct": 18,
+      "precipitacion_total_mm": 1.4
     },
     {
       "fecha": "2027-01-03",
@@ -440,7 +431,7 @@
       "horario": "18:00 a 24:00",
       "inicio_iso": "2027-01-03T18:00",
       "fin_iso": "2027-01-03T23:00",
-      "probabilidad_max_pct": 16,
+      "probabilidad_max_pct": 8,
       "precipitacion_total_mm": 0.0
     }
   ]
